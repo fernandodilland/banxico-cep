@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<SPEI_Tercero FechaOperacion="2026-12-15" Hora="18:02:30" ClaveSPEI="90646" sello="RklSTUEgREUgRUpFTVBMTyBTSU4gVkFMSURFWg==" numeroCertificado="00001000000500000001" cadenaCDA="||1|15122026|14122026|180230|90646|BANCO UNO|Comercial Ejemplo &amp; Asociados|40|002180000000000012|CEJ010101AB1|BANCO DOS|María Ejemplo Pérez|40|012180000000000044|EEPM900101ABC|FACTURA 1042|0.00|3414.9|NA|NA|0|0|NA|0|0.00|NA|NA|NA|NA|NA|NA|NA|NA|NA|NA|NA|NA|NA|NA|NA|NA|NA|00001000000500000001||RklSTUEgREUgRUpFTVBMTyBTSU4gVkFMSURFWg==" claveRastreo="EJEMPLO20261214001">
+    <Beneficiario BancoReceptor="BANCO DOS" Nombre="María Ejemplo Pérez" TipoCuenta="40" Cuenta="012180000000000044" RFC="EEPM900101ABC" Concepto="FACTURA 1042" IVA="0.00" MontoPago="3414.9"/>
+    <Ordenante BancoEmisor="BANCO UNO" Nombre="Comercial Ejemplo &amp; Asociados" TipoCuenta="40" Cuenta="002180000000000012" RFC="CEJ010101AB1"/>
+</SPEI_Tercero>

@@ -1,0 +1,38 @@
+[package]
+name = "banxico-cep"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.88"
+description = "Lee el XML del Comprobante Electrónico de Pago (CEP) del SPEI y lo concilia con el pago esperado"
+authors = ["Fernando Dilland"]
+license = "MIT"
+repository = "https://github.com/fernandodilland/banxico-cep"
+documentation = "https://docs.rs/banxico-cep"
+readme = "README.md"
+keywords = ["banxico", "spei", "cep", "mexico", "payments"]
+categories = ["finance", "parser-implementations"]
+exclude = [".github/", "docs/"]
+
+[package.metadata.docs.rs]
+all-features = true
+rustdoc-args = ["--cfg", "docsrs"]
+
+[features]
+default = []
+## Serializa los tipos públicos con serde.
+serde = ["dep:serde"]
+
+[dependencies]
+roxmltree = "0.21"
+serde = { version = "1", features = ["derive"], optional = true }
+
+[dev-dependencies]
+proptest = "1"
+serde_json = "1"
+
+[lints.rust]
+missing_docs = "warn"
+unsafe_code = "forbid"
+
+[lints.clippy]
+pedantic = { level = "warn", priority = -1 }

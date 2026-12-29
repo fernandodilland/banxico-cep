@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: banxico-cep
+abstract: "Lee el XML del Comprobante Electrónico de Pago (CEP) del SPEI y lo concilia con el pago esperado"
+type: software
+authors:
+  - given-names: Fernando
+    family-names: Dilland
+    website: https://fernandodilland.com
+repository-code: https://github.com/fernandodilland/banxico-cep
+license: MIT
+version: 1.0.0
+date-released: "2026-12-29"
